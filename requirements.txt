@@ -1,1 +1,6 @@
 aiogram>=3.4.0
+fastapi
+uvicorn[standard]
+pydantic
+aiofiles
+python-multipart
